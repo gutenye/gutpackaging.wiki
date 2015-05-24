@@ -1,5 +1,7 @@
+gutaur Development
+
 ```
-aur-cat
+app-cat
   echo version url regexp
   echo ""   if there is no _watch
 
